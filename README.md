@@ -31,8 +31,8 @@ denominato `rete_ferroviaria.sql`, che contiene le seguenti tabelle:
   - binari
   - attiva
 
-- `tratta`: contiene le informazioni inerenti alle varie tratte ferroviarie (una tratta è un collegamento
-fra due stazioni):
+- `collaboration.py`: contiene le informazioni inerenti alle varie tratte ferroviarie (una tratta è un collegamento
+  fra due stazioni):
   - id 
   - id_stazione1
   - id_stazione2
